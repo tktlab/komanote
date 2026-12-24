@@ -506,6 +506,91 @@ window.KOMA_CATALOG = {
               "alt": "玲奈「榊原君。私も、同じことを聞きたいと思っていました」　湊「じゃあ、明日も聞いていい？」　玲奈「明日は活動日です」　玲奈「……七夕の当番が終わったあとなら」"
             }
           ]
+        },
+        {
+          "number": 5,
+          "title": "七夕の約束",
+          "posted": 1798142409490,
+          "pages": [
+            {
+              "src": "media/detective-club/episode-5/001.webp",
+              "width": 900,
+              "height": 874,
+              "alt": "恋愛禁止の探偵部で、犯人は俺たちでした　第5話「七夕の約束」"
+            },
+            {
+              "src": "media/detective-club/episode-5/002.webp",
+              "width": 900,
+              "height": 993,
+              "alt": "受付089　近藤灯　灯「「片付いたら裏で待ってて」って。でも、誰も来ませんでした」　悠馬「天気のせいにできる確率は――」　小春「今日は快晴です」"
+            },
+            {
+              "src": "media/detective-club/episode-5/003.webp",
+              "width": 900,
+              "height": 1388,
+              "alt": "少し前　あの子が言う「裏」なら、　聞かなくても分かると　思ってました。　湊「昔から知ってても、省いた言葉まで同じとは限らない」"
+            },
+            {
+              "src": "media/detective-club/episode-5/004.webp",
+              "width": 900,
+              "height": 1184,
+              "alt": "玲奈「悪い答えを想像して先に帰ることもできます。でも、今なら聞けます」　受付机の裏。　短冊を外すの、　待ってる。　裏って、どこ？"
+            },
+            {
+              "src": "media/detective-club/episode-5/005.webp",
+              "width": 900,
+              "height": 1300,
+              "alt": "受付机の裏　灯「ごめん。場所を間違えた」　友人「私も伝え方が下手だった。あとで話せる？」　灯「今、少しなら」"
+            },
+            {
+              "src": "media/detective-club/episode-5/006.webp",
+              "width": 900,
+              "height": 1789,
+              "alt": "片付けのあと　湊「「当番が終わったあと」って、今日で合ってる？」　玲奈「はい。今なら二人で話せます」　湊「俺、部の仕事がない日も玲奈に会いたい」　湊「相談の話じゃなくて今日はどうだったか、玲奈に聞きたい」"
+            },
+            {
+              "src": "media/detective-club/episode-5/007.webp",
+              "width": 900,
+              "height": 945,
+              "alt": "玲奈「その前に……私のことが好きですか？」　湊「好きだよ」"
+            },
+            {
+              "src": "media/detective-club/episode-5/008.webp",
+              "width": 900,
+              "height": 1282,
+              "alt": "玲奈「私も、榊原君にだけは私の気持ちを知ってほしいです」　湊「今、湊って呼んでみて」　玲奈「湊くん。……付き合ってください」"
+            },
+            {
+              "src": "media/detective-club/episode-5/009.webp",
+              "width": 900,
+              "height": 930,
+              "alt": "湊「うん。手、いい？」　玲奈「はい」"
+            },
+            {
+              "src": "media/detective-club/episode-5/010.webp",
+              "width": 900,
+              "height": 1060,
+              "alt": "部室　小春「最後の人は戸締まりをお願いします」"
+            },
+            {
+              "src": "media/detective-club/episode-5/011.webp",
+              "width": 900,
+              "height": 1233,
+              "alt": "部員が出たあと　玲奈「さっきのは何ですか？」　湊「大丈夫かって聞こうとして」　玲奈「私は「大丈夫」って返したつもりでした。……覚えます。二回と一回」"
+            },
+            {
+              "src": "media/detective-club/episode-5/012.webp",
+              "width": 900,
+              "height": 2072,
+              "alt": "倫理規約　第5条　部員は、相談活動で得た情報を、部員自身の恋愛関係に利用してはならない。　公平性を損なう部員間の交際は、活動期間中これを禁ずる。　玲奈「明日、顧問に話します。私は、判断する側にいられません」　湊「俺も」　顧問への活動報告　7月8日　申告者"
+            }
+          ],
+          "thumbnail": {
+            "src": "media/detective-club/episode-5/thumbnail.jpg",
+            "width": 740,
+            "height": 367,
+            "alt": ""
+          }
         }
       ],
       "cover": {
