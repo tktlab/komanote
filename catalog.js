@@ -591,6 +591,85 @@ window.KOMA_CATALOG = {
             "height": 367,
             "alt": ""
           }
+        },
+        {
+          "number": 6,
+          "title": "99件の帰り道",
+          "posted": 1798143121583,
+          "pages": [
+            {
+              "src": "media/detective-club/episode-6/001.webp",
+              "width": 900,
+              "height": 1686,
+              "alt": "恋愛禁止の探偵部で、犯人は俺たちでした　第6話「99件の帰り道」"
+            },
+            {
+              "src": "media/detective-club/episode-6/002.webp",
+              "width": 900,
+              "height": 1015,
+              "alt": "湊「その25分の間、誰がどこにいた？」"
+            },
+            {
+              "src": "media/detective-club/episode-6/003.webp",
+              "width": 900,
+              "height": 1140,
+              "alt": "同じ日　15時35分　紬「それで、どうなりました？」　「明日も、同じ時間に　来てって」"
+            },
+            {
+              "src": "media/detective-club/episode-6/004.webp",
+              "width": 900,
+              "height": 1446,
+              "alt": "8月28日　模擬　悠馬「これも一件に入る？」　小春「練習です」　河合 梓"
+            },
+            {
+              "src": "media/detective-club/episode-6/005.webp",
+              "width": 900,
+              "height": 1947,
+              "alt": "16時11分の続き　廊下側　部室に一歩入る　悠馬「廊下からは投入口が見えない。一歩、中に入れば…」　湊「扉が開いてれば誰でも入れる。部員と決めるには早い」"
+            },
+            {
+              "src": "media/detective-club/episode-6/006.webp",
+              "width": 900,
+              "height": 1615,
+              "alt": "悠馬「二人はいつから資料庫にいた？一緒なら、お互いの証人になれる」　玲奈「榊原君は、私と――」　「記録整理です」　湊「俺も御影部長も候補に残して。二人で同じことを言っても、ほかに証人はいない」"
+            },
+            {
+              "src": "media/detective-club/episode-6/007.webp",
+              "width": 900,
+              "height": 1475,
+              "alt": "観察記録 1　二人は隣に座らない　玲奈「まず、観察されたことが本当か。そこから確かめます」　悠馬「明日、椅子を借りる」　小春「返却予定も書いてください」"
+            },
+            {
+              "src": "media/detective-club/episode-6/008.webp",
+              "width": 900,
+              "height": 1725,
+              "alt": "片付け後　顧問への活動報告　7月8日　申告者　玲奈「先生に聞きました。体制が変わるなら、昇格申請は一度取り下げるそうです」　文化祭のあと　湊「出すなら、俺も書く」"
+            },
+            {
+              "src": "media/detective-club/episode-6/009.webp",
+              "width": 900,
+              "height": 1670,
+              "alt": "玲奈「……依頼を受けて、初めて怖くなったみたいです」　湊「俺は、聞かれた時に答えられなかった。明日はどうする？」　玲奈「部では今までどおり。話す時は、私から」　湊「分かった。でも二人のことなら、俺も話す」"
+            },
+            {
+              "src": "media/detective-club/episode-6/010.webp",
+              "width": 900,
+              "height": 1103,
+              "alt": "湊「また明日、玲奈」　玲奈「……はい、湊くん」"
+            },
+            {
+              "src": "media/detective-club/episode-6/011.webp",
+              "width": 900,
+              "height": 1858,
+              "alt": "部員同士で　付き合ってない？　8月29日　22:14　相談内容を使って　相手を落としたって噂　受付番号100"
+            }
+          ],
+          "thumbnail": {
+            "src": "media/detective-club/episode-6/thumbnail.jpg",
+            "width": 740,
+            "height": 374,
+            "alt": ""
+          }
         }
       ],
       "cover": {
