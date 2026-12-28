@@ -1244,6 +1244,215 @@ window.KOMA_CATALOG = {
         "height": 1350,
         "alt": "恋愛禁止の探偵部で、犯人は俺たちでした　第1話「100件目の依頼」"
       }
+    },
+    {
+      "id": "ashita-no-wasuremono",
+      "title": "明日の忘れ物",
+      "oneShot": true,
+      "status": "短編・読切",
+      "genre": "家族・ファンタジー",
+      "summary": "双瀬駅には毎朝、明日だれかがなくすものがひとつ届く。弟の律が町を離れる前日、駅員の澪は見覚えのある白い靴を見つけた。かかとには、澪が赤い糸で縫った小さなバツ印。",
+      "cover": {
+        "src": "media/ashita-no-wasuremono/cover.webp",
+        "width": 420,
+        "height": 840,
+        "alt": "明日の忘れ物　駅の窓から鉄橋を眺める澪"
+      },
+      "hero": {
+        "src": "media/ashita-no-wasuremono/hero.webp",
+        "width": 1200,
+        "height": 600,
+        "alt": "十二年前の川原で、空を見上げる澪と律"
+      },
+      "episodes": [
+        {
+          "number": 1,
+          "title": "明日の忘れ物",
+          "posted": 1798486861143,
+          "thumbnail": {
+            "src": "media/ashita-no-wasuremono/hero.webp",
+            "width": 1200,
+            "height": 600,
+            "alt": "十二年前の川原で、空を見上げる澪と律"
+          },
+          "pages": [
+            {
+              "src": "media/ashita-no-wasuremono/episode-1/001.webp",
+              "width": 900,
+              "height": 1800,
+              "alt": "明日の　忘れ物"
+            },
+            {
+              "src": "media/ashita-no-wasuremono/episode-1/002.webp",
+              "width": 900,
+              "height": 1872,
+              "alt": "うちの駅では、朝、窓を開けると　明日、だれかがなくすものが　ひとつ届く。"
+            },
+            {
+              "src": "media/ashita-no-wasuremono/episode-1/003.webp",
+              "width": 900,
+              "height": 1920,
+              "alt": "始発が出ると、消える。　翌朝　おさかな、逃げそうだよ　セーフ！　セーフ　たまに、間に合う。"
+            },
+            {
+              "src": "media/ashita-no-wasuremono/episode-1/004.webp",
+              "width": 900,
+              "height": 2460,
+              "alt": "一週間後"
+            },
+            {
+              "src": "media/ashita-no-wasuremono/episode-1/005.webp",
+              "width": 900,
+              "height": 2192,
+              "alt": "なんで赤？　これしかなかった　わたしが縫った、弟の靴だ。　律？今、どこ？　……布団の、右のほう"
+            },
+            {
+              "src": "media/ashita-no-wasuremono/episode-1/006.webp",
+              "width": 900,
+              "height": 2136,
+              "alt": "姉ちゃん、弁当。　忘れてったよ　明日、川、行かないでね　なんで？　始発で出るのに靴、泥だらけになったらどうすんの　……姉ちゃん"
+            },
+            {
+              "src": "media/ashita-no-wasuremono/episode-1/007.webp",
+              "width": 900,
+              "height": 1856,
+              "alt": "始発で出るって、俺から聞いた？　だって、寮に遅れたら……　入寮、午後の三時　……あ、そっか　律！　今度は船、直すんだってな　まずはサビ落とし！"
+            },
+            {
+              "src": "media/ashita-no-wasuremono/episode-1/008.webp",
+              "width": 900,
+              "height": 1976,
+              "alt": "明日、弟はこの町を出る。　港町の造船所で働く。　律くん、わざわざ挨拶に来てくれてね　町じゅう回って、あと一人だって　へえ。だれだろ　あんただよ"
+            },
+            {
+              "src": "media/ashita-no-wasuremono/episode-1/009.webp",
+              "width": 900,
+              "height": 1984,
+              "alt": "十二年前、わたしは十五、律は七つ。　手を振り返してくれた人の数だけ、石を並べた。　ひとり！　ふたり！　あっ、さんにん！　最後のは窓ふいてた　きびしー"
+            },
+            {
+              "src": "media/ashita-no-wasuremono/episode-1/010.webp",
+              "width": 900,
+              "height": 2176,
+              "alt": "あっちから見たらうちら、どんくらいかな　こんくらい　ちっさ　じゃ、今度姉ちゃんが乗ってよ　おれ、ここで振るから　やだよ。ひとりで川に残すの"
+            },
+            {
+              "src": "media/ashita-no-wasuremono/episode-1/011.webp",
+              "width": 900,
+              "height": 1696,
+              "alt": "じゃあ、なんさいならいいの　わたしより、でっかくなったら。　おかえり。パン、つぶれてる　あんたの。"
+            },
+            {
+              "src": "media/ashita-no-wasuremono/episode-1/012.webp",
+              "width": 900,
+              "height": 1968,
+              "alt": "これも持ってきなよ　それ、姉ちゃんの　……港まで、ついてこうか　そしたらさ、帰り、姉ちゃんひとりじゃん　……そうだね。"
+            },
+            {
+              "src": "media/ashita-no-wasuremono/episode-1/013.webp",
+              "width": 900,
+              "height": 2056,
+              "alt": "明日、休みだよね　うん　五時に、駅、来て。　ちょっとつき合ってほしい。"
+            },
+            {
+              "src": "media/ashita-no-wasuremono/episode-1/014.webp",
+              "width": 900,
+              "height": 2048,
+              "alt": "翌朝、五時。　律？　弟くんから。さっき、これ一枚だけ買ってったよ　双瀬　→　川向　……隣の駅？　裏に、字。"
+            },
+            {
+              "src": "media/ashita-no-wasuremono/episode-1/015.webp",
+              "width": 900,
+              "height": 1592,
+              "alt": "石、並べとく。　ブブッ　ブブ　……もう！　あの川原だ。　かばん、ちょっとお願い！"
+            },
+            {
+              "src": "media/ashita-no-wasuremono/episode-1/016.webp",
+              "width": 900,
+              "height": 1904,
+              "alt": "律！"
+            },
+            {
+              "src": "media/ashita-no-wasuremono/episode-1/017.webp",
+              "width": 900,
+              "height": 2064,
+              "alt": "おっそい　……あんたねえ　電話ぐらい持ってってよ　あ。かばんだ　……もう、いいだろ？"
+            },
+            {
+              "src": "media/ashita-no-wasuremono/episode-1/018.webp",
+              "width": 900,
+              "height": 2216,
+              "alt": "わたし、あんたが乗るの、勝手に決めてたね　律は、どこへ行きたい？　五時半は、ここ。　その次ので、川向。"
+            },
+            {
+              "src": "media/ashita-no-wasuremono/episode-1/019.webp",
+              "width": 900,
+              "height": 2096,
+              "alt": "姉ちゃんと朝めし食って、そっから港。　双瀬　→　川向　……これ、わたしの？　うん　一回くらい、姉ちゃんのこと、見送りたかったんだよ。"
+            },
+            {
+              "src": "media/ashita-no-wasuremono/episode-1/020.webp",
+              "width": 900,
+              "height": 2040,
+              "alt": "……一駅だけ？　練習だから　左、ほどけてるよ　ん"
+            },
+            {
+              "src": "media/ashita-no-wasuremono/episode-1/021.webp",
+              "width": 900,
+              "height": 1976,
+              "alt": "進行方向、左ね！　何年、駅員やってると思ってんの！"
+            },
+            {
+              "src": "media/ashita-no-wasuremono/episode-1/022.webp",
+              "width": 900,
+              "height": 2136,
+              "alt": "五時半。　律、次のに乗るって。かばん、もうちょっといい？　はいよ。いってらっしゃい　五時三十二分　……いってきます。"
+            },
+            {
+              "src": "media/ashita-no-wasuremono/episode-1/023.webp",
+              "width": 900,
+              "height": 1992,
+              "alt": "ごとん　ずぼっ"
+            },
+            {
+              "src": "media/ashita-no-wasuremono/episode-1/024.webp",
+              "width": 900,
+              "height": 2104,
+              "alt": "うそ、どこっ　ダダン"
+            },
+            {
+              "src": "media/ashita-no-wasuremono/episode-1/025.webp",
+              "width": 900,
+              "height": 1584,
+              "alt": "明日の忘れ物　25ページ"
+            },
+            {
+              "src": "media/ashita-no-wasuremono/episode-1/026.webp",
+              "width": 900,
+              "height": 2296,
+              "alt": "明日の忘れ物　26ページ"
+            },
+            {
+              "src": "media/ashita-no-wasuremono/episode-1/027.webp",
+              "width": 900,
+              "height": 2256,
+              "alt": "六時二十四分　川向駅　何人、手を振り返してくれたと思う？　ひとり？　あと、後ろのおじさん　あの人、窓ふいてた　で、どんくらいだった？　おれ"
+            },
+            {
+              "src": "media/ashita-no-wasuremono/episode-1/028.webp",
+              "width": 900,
+              "height": 1712,
+              "alt": "こんくらい　ちっさ　でも、"
+            },
+            {
+              "src": "media/ashita-no-wasuremono/episode-1/029.webp",
+              "width": 900,
+              "height": 2072,
+              "alt": "笑ってんの、ちゃんと見えたよ。　おわり"
+            }
+          ]
+        }
+      ]
     }
   ]
 };

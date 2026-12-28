@@ -71,7 +71,7 @@ function status(work) {
 function episodeCard(work, episode) {
   return `<article class="episode-card"><a href="${url(work, episode)}">
     <div class="episode-art">${artwork(episode.thumbnail || episode.pages[0])}</div>
-    <div class="episode-copy"><div><p class="episode-kicker">${episodeLabel(episode)}</p><h3>${escape(episode.title)}</h3></div>${arrow}</div>
+    <div class="episode-copy"><div><p class="episode-kicker">${work.oneShot ? '短編・読切' : episodeLabel(episode)}</p><h3>${escape(episode.title)}</h3></div>${arrow}</div>
   </a></article>`;
 }
 
@@ -83,7 +83,7 @@ function workGrid() {
   return `<div class="work-grid">${catalog.works.map(work => `<article class="work-card"><a href="${url(work)}">
     <div class="work-art">${artwork(work.cover || work.episodes[0].pages[0])}</div>
     <div class="work-copy"><p class="work-meta">${status(work)}</p><h3>${escape(work.title)}</h3>
-      <p class="work-count">公開中のエピソード ${work.episodes.length}話</p><span class="work-link">作品を見る ${arrow}</span>
+      <p class="work-count">${work.oneShot ? '全1話・完結' : `公開中のエピソード ${work.episodes.length}話`}</p><span class="work-link">作品を見る ${arrow}</span>
     </div>
   </a></article>`).join('')}</div>`;
 }
@@ -97,11 +97,11 @@ function feature(work, isHome) {
       <p class="work-meta">${status(work)}</p>
       <h1 id="series-title">${work.titleLines ? work.titleLines.map(line => `<span>${escape(line)}</span>`).join('') : escape(work.title)}</h1>
       <p class="feature-summary">${escape(work.summary)}</p>
-      <div class="feature-actions"><a class="button primary" href="${url(work, start)}">${episodeLabel(start)}を読む ${arrow}</a>
-        <a class="feature-link" href="${isHome ? url(work) : '#episodes'}">${isHome ? '作品を見る' : 'エピソード一覧'} <span aria-hidden="true">${isHome ? '↗' : '↓'}</span></a>
+      <div class="feature-actions"><a class="button primary" href="${url(work, start)}">${work.oneShot ? '本編' : episodeLabel(start)}を読む ${arrow}</a>
+        ${work.oneShot ? '' : `<a class="feature-link" href="${isHome ? url(work) : '#episodes'}">${isHome ? '作品を見る' : 'エピソード一覧'} <span aria-hidden="true">${isHome ? '↗' : '↓'}</span></a>`}
       </div>
     </div>
-    <div class="feature-art">${artwork(art, '', 'eager')}<span class="feature-caption">${episodeLabel(last)}まで公開中</span></div>
+    <div class="feature-art">${artwork(art, '', 'eager')}<span class="feature-caption">${work.oneShot ? '全1話・完結' : episodeLabel(last) + 'まで公開中'}</span></div>
   </section>`;
 }
 
@@ -129,10 +129,11 @@ function series(work) {
   document.title = `${work.title} | コマノート`;
   main.innerHTML = `<div class="container series-page"><nav class="breadcrumbs" aria-label="パンくず"><a href="./index.html?view=works">作品一覧</a><span aria-hidden="true">/</span><span aria-current="page">${escape(work.title)}</span></nav>
     ${feature(work, false)}
-    <section class="home-section" id="episodes" aria-labelledby="episodes-title"><div class="section-head">
+    ${work.oneShot ? '' : `<section class="home-section" id="episodes" aria-labelledby="episodes-title"><div class="section-head">
       <h2 id="episodes-title">エピソード一覧 <small>全${work.episodes.length}話</small></h2>
       <label class="sort"><span class="visually-hidden">表示順</span><select id="episode-order"><option value="ascending">第1話から</option><option value="descending">新しい順</option></select></label>
-    </div><div id="episode-list"></div></section></div>`;
+    </div><div id="episode-list"></div></section>`}</div>`;
+  if (work.oneShot) return;
   const order = document.querySelector('#episode-order');
   const list = document.querySelector('#episode-list');
   function showEpisodes() {
@@ -159,7 +160,7 @@ function bookmarks() {
       const resume = record.position > 0.01 && record.position < 0.99;
       return `<li><a href="${url(work, episode)}${resume ? '&amp;resume=1' : ''}">
         <div class="saved-art">${artwork(episode.thumbnail || episode.pages[0])}</div>
-        <div><p class="episode-kicker">${escape(work.title)}</p><h2>${episodeLabel(episode)} ${escape(episode.title)}</h2></div>
+        <div><p class="episode-kicker">${work.oneShot ? '短編・読切' : escape(work.title)}</p><h2>${work.oneShot ? '' : episodeLabel(episode)} ${escape(episode.title)}</h2></div>
         <span class="saved-action">${resume ? '続きから読む' : '読む'} ${arrow}</span></a></li>`;
     }).join('')}</ul>` : `<div class="empty-state">${flag}<p>しおりに追加した話や、読みかけの話がここに表示されます。</p><a class="button primary" href="./index.html?view=works">作品を探す ${arrow}</a></div>`}
   </section>`;
@@ -169,19 +170,19 @@ function reader(work, episode) {
   const index = work.episodes.indexOf(episode);
   const previous = work.episodes[index - 1];
   const next = work.episodes[index + 1];
-  const label = episodeLabel(episode);
+  const label = work.oneShot ? '読切' : episodeLabel(episode);
   const key = recordKey(work, episode);
   let record = readingRecords()[key] || {position: 0, pinned: false};
-  document.title = `${label} ${episode.title} | ${work.title} | コマノート`;
+  document.title = work.oneShot ? `${work.title} | 短編漫画 | コマノート` : `${label} ${episode.title} | ${work.title} | コマノート`;
   document.body.classList.add('reader-mode');
-  header.innerHTML = `<div class="reader-bar"><a class="reader-back" href="${url(work)}#episodes"><span aria-hidden="true">‹</span> 話一覧</a>
+  header.innerHTML = `<div class="reader-bar"><a class="reader-back" href="${url(work)}${work.oneShot ? '' : '#episodes'}"><span aria-hidden="true">‹</span> ${work.oneShot ? '作品紹介' : '話一覧'}</a>
     <span class="reader-bar-title">${label} ${escape(episode.title)}</span>
     <button class="reader-save" type="button" aria-label="しおりに追加" aria-pressed="${Boolean(record.pinned)}">${flag}</button></div>
     <div class="reading-track" aria-hidden="true"><i></i></div>`;
-  main.innerHTML = `<article class="reader"><header class="reader-intro"><a href="${url(work)}">${escape(work.title)}</a><h1><span>${label}</span> ${escape(episode.title)}</h1></header>
+  main.innerHTML = `<article class="reader"><header class="reader-intro${work.oneShot ? ' visually-hidden' : ''}">${work.oneShot ? '' : `<a href="${url(work)}">${escape(work.title)}</a>`}<h1><span>${label}</span> ${escape(episode.title)}</h1></header>
     <div class="reader-pages">${episode.pages.map((page, index) => image(page, 'manga-page', index < 2 ? 'eager' : 'lazy')).join('')}</div>
     <nav class="reader-end" aria-label="次に読むエピソード"><p>${label} おわり</p>
-      ${next ? `<a class="button primary next-episode" href="${url(work, next)}"><span>次の話へ<small>${episodeLabel(next)} ${escape(next.title)}</small></span>${arrow}</a>` : `<a class="button primary" href="${url(work)}#episodes">エピソード一覧に戻る ${arrow}</a>`}
+      ${work.oneShot ? `<a class="button primary" href="./index.html?view=works">作品一覧に戻る ${arrow}</a>` : next ? `<a class="button primary next-episode" href="${url(work, next)}"><span>次の話へ<small>${episodeLabel(next)} ${escape(next.title)}</small></span>${arrow}</a>` : `<a class="button primary" href="${url(work)}#episodes">エピソード一覧に戻る ${arrow}</a>`}
       ${previous ? `<a class="previous" href="${url(work, previous)}"><span aria-hidden="true">←</span> ${episodeLabel(previous)} ${escape(previous.title)}</a>` : ''}
     </nav></article>`;
   footer.hidden = true;
